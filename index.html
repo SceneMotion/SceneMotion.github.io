@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scene Motion: Agentic Authoring of Multi-Entity 3D Interactions</title>
+  <meta name="description"
+    content="Scene Motion: agentic authoring of multi-entity 3D interactions between characters, robots and objects." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="site/style.css" />
+  <script type="importmap">
+  { "imports": { "three": "./site/vendor/three/build/three.module.min.js", "three/addons/": "./site/vendor/three/examples/jsm/" } }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#authoring">Skip to the scenes</a>
+
+  <nav class="topbar" aria-label="Sections">
+    <div class="wrap topbar-row">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.4 13.6l7.2-7.2" /><circle cx="4.5" cy="15.5" r="2.7" /><circle cx="15.5" cy="4.5" r="2.7" /></svg>
+        <span>Scene Motion</span>
+      </a>
+      <div class="topbar-links" id="topbar-links">
+        <a href="#authoring">Authoring</a>
+        <a href="#mechanisms">Mechanisms</a>
+        <a href="#validation">Validation</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero wrap" id="top">
+      <h1>Scene Motion</h1>
+      <p class="subtitle">Agentic Authoring of Multi-Entity 3D Interactions</p>
+    </header>
+
+    <!-- part 1: the one permanent viewer of the page, four scenes to enter and their version histories -->
+    <section class="part wrap" id="authoring" aria-labelledby="authoring-title">
+      <header class="part-head">
+        <p class="eyebrow">Part 1</p>
+        <h2 id="authoring-title">Interactive Scene Authoring</h2>
+        <p class="lead" id="authoring-lead"></p>
+      </header>
+      <div class="entries" id="entries" role="tablist" aria-label="Scenes"></div>
+      <div class="workspace" id="workspace" role="tabpanel">
+        <div id="authoring-player"></div>
+        <aside class="session" id="session" aria-label="Instruction, versions and steps"></aside>
+      </div>
+    </section>
+
+    <!-- part 2: the six relations, six mechanisms with two recorded demos each -->
+    <section class="part wrap" id="mechanisms" aria-labelledby="mechanisms-title">
+      <header class="part-head">
+        <p class="eyebrow">Part 2</p>
+        <h2 id="mechanisms-title">From Motion to Interaction</h2>
+        <p class="lead" id="mechanisms-lead"></p>
+      </header>
+      <div id="mechanisms-body"></div>
+    </section>
+
+    <!-- part 3: four groups of eight cases -->
+    <section class="part wrap" id="validation" aria-labelledby="validation-title">
+      <header class="part-head">
+        <p class="eyebrow">Part 3</p>
+        <h2 id="validation-title">Generalization and Composition</h2>
+        <p class="lead" id="validation-lead"></p>
+      </header>
+      <nav class="group-links" id="group-links" aria-label="Validation groups"></nav>
+      <div id="validation-body"></div>
+    </section>
+  </main>
+
+  <!-- the inspector: one scene with its timeline and its report; its viewer exists only while it is open -->
+  <dialog class="inspector" id="inspector" aria-labelledby="inspector-title">
+    <header class="inspector-head">
+      <div class="inspector-heading">
+        <p class="eyebrow" id="inspector-context"></p>
+        <h2 id="inspector-title"></h2>
+      </div>
+      <div class="segmented" id="inspector-tabs" role="group" aria-label="Versions of this scene"></div>
+      <button type="button" class="icon-button" id="inspector-close" aria-label="Close the inspector">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" /></svg>
+      </button>
+    </header>
+    <div class="inspector-body">
+      <div class="inspector-player" id="inspector-player"></div>
+      <div class="report" id="inspector-report"></div>
+    </div>
+  </dialog>
+
+  <noscript><p class="wrap">This page needs JavaScript to show its scenes.</p></noscript>
+  <script type="module" src="site/app.js"></script>
+</body>
+</html>

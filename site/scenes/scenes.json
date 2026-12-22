@@ -1,0 +1,1117 @@
+{
+ "authoring": {
+  "title": "Interactive Scene Authoring",
+  "lead": "Explore how language instructions become coordinated 3D interactions. Follow each scene from its initial plan through subsequent edits, with motion, interaction relations, and events shown together.",
+  "entries": [
+   {
+    "id": "curious-garden",
+    "title": "A Curious Garden",
+    "tagline": "Directional alignment",
+    "cast": [
+     "EVE",
+     "WALL-E",
+     "Unitree G1",
+     "Whale Girl",
+     "Flower"
+    ],
+    "versions": [
+     {
+      "scene": "garden_circle",
+      "instruction": "EVE, WALL-E, G1 and the whale girl circle the flower, all eyes on it. The flower's head follows EVE and nobody else.",
+      "label": "v1",
+      "changes": []
+     },
+     {
+      "scene": "garden_dance",
+      "instruction": "Stay in place and dance.",
+      "label": "v2",
+      "changes": [
+       "duration: 7.9 s -> 7.5 s",
+       "event dance added at 0.5 s",
+       "event go removed",
+       "event pose added at 6.5 s",
+       "event stop removed",
+       "entities.eve.placement.position: [-1.1107, 0.15, -0.6412] -> [-0, 0.15, 1.2825]",
+       "and 5 more changes"
+      ]
+     },
+     {
+      "scene": "garden_circle_dance",
+      "instruction": "Dance while you circle.",
+      "label": "v3",
+      "changes": [
+       "duration: 7.5 s -> 7.9 s",
+       "event dance removed",
+       "event go added at 0.5 s",
+       "event pose removed",
+       "event stop added at 6.9 s",
+       "entities.eve: 9 values changed, e.g. placement.position: [-0, 0.15, 1.2825] -> [-1.1107, 0.15, -0.6412]",
+       "and 3 more changes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "small-delivery",
+    "title": "A Small Delivery",
+    "tagline": "Manipulation",
+    "cast": [
+     "WALL-E",
+     "EVE",
+     "seedling pot"
+    ],
+    "versions": [
+     {
+      "scene": "delivery",
+      "instruction": "WALL-E picks up the seedling pot and hands it to EVE; EVE takes it, turns and sets it on the stand.",
+      "label": "v1",
+      "changes": []
+     },
+     {
+      "scene": "delivery_approach",
+      "instruction": "Let EVE come closer first, then take it.",
+      "label": "v2",
+      "changes": [
+       "duration: 7.5 s -> 8.56 s",
+       "event arrive added at 3.76 s",
+       "event clear: 4.9 s -> 5.96 s",
+       "event go added at 0.6 s",
+       "event hold_out: 3.5 s -> 4.56 s",
+       "event offer: 3.9 s -> 4.96 s",
+       "and 11 more changes"
+      ]
+     },
+     {
+      "scene": "delivery_swap",
+      "instruction": "Swap who hands over and who receives.",
+      "label": "v3",
+      "changes": [
+       "duration: 8.56 s -> 6.9 s",
+       "event arrive removed",
+       "event arrived added at 5.8 s",
+       "event backed removed",
+       "event clear: 5.96 s -> 4.1 s",
+       "event go removed",
+       "and 25 more changes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "carry-together",
+    "title": "Carry Together",
+    "tagline": "Cooperation",
+    "cast": [
+     "Unitree G1",
+     "Scout",
+     "long crate"
+    ],
+    "versions": [
+     {
+      "scene": "carry",
+      "instruction": "G1 and Scout lift the long crate together, carry it sideways and set it down.",
+      "label": "v1",
+      "changes": []
+     },
+     {
+      "scene": "carry_walle",
+      "instruction": "Replace Scout with WALL-E.",
+      "label": "v2",
+      "changes": [
+       "entity scout replaced by walle",
+       "relation scout_looks removed",
+       "relation walle_looks added",
+       "entities.crate.placement.position: [-0.5, 0, 0] -> [0.5, 0, -0.5657]",
+       "entities.crate.placement.yaw: 0 -> -41.472",
+       "entities.g1: 14 values changed, e.g. placement.position: [-0.5, 0, -0.4883] -> [0.8236, 0, -0.9318]",
+       "and 11 more changes"
+      ]
+     },
+     {
+      "scene": "carry_slow",
+      "instruction": "Move a little slower.",
+      "label": "v3",
+      "changes": [
+       "entity walle replaced by scout",
+       "relation walle_looks removed",
+       "relation scout_looks added",
+       "duration: 6.4 s -> 7.6 s",
+       "event arrive: 4.6 s -> 5.8 s",
+       "event place: 5.2 s -> 6.4 s",
+       "and 14 more changes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "horse-and-rider",
+    "title": "Horse and Rider",
+    "tagline": "Cross-body contact",
+    "cast": [
+     "Scout",
+     "Mechanical horse"
+    ],
+    "versions": [
+     {
+      "scene": "little_passenger",
+      "instruction": "Scout rides the mechanical horse: it sets off, turns as it walks and comes to a stop.",
+      "label": "v1",
+      "changes": []
+     },
+     {
+      "scene": "horse_nose",
+      "instruction": "Let Scout walk up and touch the horse's nose.",
+      "label": "v2",
+      "changes": [
+       "relation in_saddle removed",
+       "relation hand_on_nose added",
+       "duration: 6.2 s -> 8.55 s",
+       "event go: 0.5 s -> 0.4 s",
+       "event low added at 3.25 s",
+       "event lower added at 1.85 s",
+       "and 21 more changes"
+      ]
+     },
+     {
+      "scene": "horse_dance",
+      "instruction": "Let them dance together.",
+      "label": "v3",
+      "changes": [
+       "relation hand_on_nose removed",
+       "relation horse_looks added",
+       "relation scout_looks_again added",
+       "duration: 8.55 s -> 6.9 s",
+       "event dance added at 0.6 s",
+       "event done added at 5.4 s",
+       "and 19 more changes"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "mechanisms": {
+  "title": "From Motion to Interaction",
+  "lead": "Contact, motion coupling, directional alignment, and spatial coordination turn individual motions into coherent multi-entity interactions. Twelve examples illustrate how these relations unfold over time and compose into complex tasks.",
+  "relations": [
+   {
+    "type": "contact",
+    "name": "Unilateral Contact",
+    "definition": "A limb follows a point on another entity."
+   },
+   {
+    "type": "connect",
+    "name": "Bilateral Contact",
+    "definition": "Two limbs move to one shared contact point."
+   },
+   {
+    "type": "attach",
+    "name": "Kinematic Attachment",
+    "definition": "An entity moves with whatever holds or carries it."
+   },
+   {
+    "type": "orient",
+    "name": "Directional Alignment",
+    "definition": "A head or sensor turns toward a target."
+   },
+   {
+    "type": "distance",
+    "name": "Relative Proximity",
+    "definition": "One entity keeps a set range from another."
+   },
+   {
+    "type": "avoid",
+    "name": "Spatial Exclusion",
+    "definition": "Two entities keep a clearance between them."
+   }
+  ],
+  "parts": [
+   {
+    "id": "contact",
+    "title": "Establishing Contact",
+    "lead": "Hold one-sided contact between moving bodies, from a hand following a door handle to a bird landing on an outstretched fin.",
+    "demos": [
+     {
+      "scene": "bird_on_hand",
+      "title": "A Soft Landing",
+      "cast": "EVE x Bird",
+      "summary": "EVE floats forward and holds out a fin; a bird glides in and lands exactly on it, and stays on it as she brings it round to look.",
+      "focus": "A landing that meets a body in motion, then contact that moves with it"
+     },
+     {
+      "scene": "open_the_way",
+      "title": "Open the Way",
+      "cast": "Unitree G1 x Door",
+      "summary": "G1 walks up, takes the handle, moves forward with the swinging door and lets go.",
+      "focus": "A hand follows a moving target on an articulated object"
+     }
+    ]
+   },
+   {
+    "id": "together",
+    "title": "Moving Together",
+    "lead": "Couple carriers and passengers through attachment, so that grasping hands, shared objects, and supported bodies move together.",
+    "demos": [
+     {
+      "scene": "precious_cargo",
+      "title": "Precious Cargo",
+      "cast": "WALL-E x EVE x Tray x Seedling pot",
+      "summary": "WALL-E and EVE hold a tray by its two handles and move the seedling to another stand, one rolling, one hovering.",
+      "focus": "Different bodies bear the same object"
+     },
+     {
+      "scene": "little_passenger",
+      "title": "A Little Passenger",
+      "cast": "Scout x Mechanical horse",
+      "summary": "Scout rides the mechanical horse as it sets off, turns and comes to a stop.",
+      "focus": "Carrying, and the two motions staying in step"
+     }
+    ]
+   },
+   {
+    "id": "transfer",
+    "title": "Passing Objects",
+    "lead": "Coordinate grasping, release, and reception as an object moves between participants, through direct handovers or flight.",
+    "demos": [
+     {
+      "scene": "pass_the_seedling",
+      "title": "Pass the Seedling",
+      "cast": "WALL-E -> EVE -> Spot",
+      "summary": "The seedling pot goes from WALL-E to EVE to Spot, whose arm takes it by the rim and sets it on the display stand.",
+      "focus": "One object moves across three kinds of body"
+     },
+     {
+      "scene": "catch_and_return",
+      "title": "Catch and Return",
+      "cast": "Unitree G1 x Scout x Ball",
+      "summary": "G1 throws the ball, Scout catches it, waits a moment and throws it back.",
+      "focus": "Held, in flight and caught again: the state of the ball switches"
+     }
+    ]
+   },
+   {
+    "id": "meeting",
+    "title": "Meeting in Motion",
+    "lead": "Coordinate mutual contact between independently moving bodies, allowing different embodiments to converge on a shared interaction point.",
+    "demos": [
+     {
+      "scene": "friendly_greeting",
+      "title": "A Friendly Greeting",
+      "cast": "Unitree G1 x Scout",
+      "summary": "G1 and Scout walk toward each other, shake hands, and step apart.",
+      "focus": "Two bodies of different proportions settle on one shared contact point"
+     },
+     {
+      "scene": "high_five",
+      "title": "A High-Flying High Five",
+      "cast": "WALL-E x EVE",
+      "summary": "WALL-E rolls forward as EVE descends. They raise their arms, exchange a high five, and celebrate.",
+      "focus": "A brief mutual contact between a rolling and a hovering body"
+     }
+    ]
+   },
+   {
+    "id": "space",
+    "title": "Coordinating in Space",
+    "lead": "Coordinate entities without physical contact by maintaining relative distances and respecting spatial clearance throughout motion.",
+    "demos": [
+     {
+      "scene": "stay_close",
+      "title": "Stay Close",
+      "cast": "Unitree Go2 x Drone",
+      "summary": "Go2 speeds up, turns and slows down on a winding run; the drone keeps 1.5 m from it all the way, its camera on the dog.",
+      "focus": "Relative spacing across two ways of moving, without contact"
+     },
+     {
+      "scene": "crossing_paths",
+      "title": "Crossing Paths",
+      "cast": "WALL-E x Unitree G1",
+      "summary": "WALL-E and G1 approach a shared crossing from different directions, step around each other, and continue toward their destinations.",
+      "focus": "Collision-free coordination between independently moving bodies"
+     }
+    ]
+   },
+   {
+    "id": "compose",
+    "title": "Composing Events",
+    "lead": "Connect individual interactions through shared events to create tasks with sequential and overlapping actions.",
+    "demos": [
+     {
+      "scene": "delivery_partners",
+      "title": "Delivery Partners",
+      "cast": "Go2 x WALL-E x EVE x Seedling pot",
+      "summary": "Go2 brings the pot on its back; EVE takes it off, hands it to WALL-E, and WALL-E sets it down.",
+      "focus": "Transport, pick-up, handover and placement as one task"
+     },
+     {
+      "scene": "follow_the_light",
+      "title": "Follow the Light",
+      "cast": "EVE x Fish x Flower x Glowing orb",
+      "summary": "EVE carries a glowing orb along the pond and the flower bed; the fish swims after it, the flower turns toward it, and EVE sets it down.",
+      "focus": "A swimmer, a hoverer and a rooted body share one target"
+     }
+    ]
+   }
+  ]
+ },
+ "validation": {
+  "title": "Generalization and Composition",
+  "lead": "Thirty-two examples examine how interaction programs adapt to different bodies, respond to language instructions, and combine into longer tasks.",
+  "groups": [
+   {
+    "id": "A",
+    "title": "Diverse Casts, Diverse Interactions",
+    "lead": "Explore interactions across robots, creatures, and articulated objects, spanning contact, carrying, handovers, and directional alignment.",
+    "cases": [
+     {
+      "id": "A1",
+      "scene": "hoop_drone",
+      "cast": "Unitree G1, Drone, Hoop",
+      "text": "G1 throws a hoop and the drone flies through it in mid-air."
+     },
+     {
+      "id": "A2",
+      "scene": "dance_battle",
+      "cast": "Unitree G1, Scout",
+      "text": "A dance battle: each dances a turn while the other watches."
+     },
+     {
+      "id": "A3",
+      "scene": "bird_branch",
+      "cast": "Bird, Tree, EVE",
+      "text": "A bird glides in and lands exactly on a branch while EVE watches."
+     },
+     {
+      "id": "A4",
+      "scene": "desk",
+      "cast": "Microduck, two lamps",
+      "text": "A duck robot walks across a desk; one lamp follows it, the other hops along."
+     },
+     {
+      "id": "A5",
+      "scene": "sky_dragons",
+      "cast": "Dragon, Charizard, Unitree G1, Radar dish",
+      "text": "Two flyers circle overhead; G1 and a radar dish turn to track them."
+     },
+     {
+      "id": "A6",
+      "scene": "reef_fish",
+      "cast": "Fish, Gyarados, Jellyfish",
+      "text": "Two swimmers circle a jellyfish under water."
+     },
+     {
+      "id": "A7",
+      "scene": "light_fish",
+      "cast": "EVE, Fish, Glowing orb",
+      "text": "EVE moves the orb along the pond; the fish turns and swims after it."
+     },
+     {
+      "id": "A8",
+      "scene": "ball_round",
+      "cast": "WALL-E, EVE, Unitree G1, Ball",
+      "text": "Three pass a ball in turn; every head turns to whoever holds it."
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "title": "One Interaction, Diverse Casts",
+    "lead": "Keep the task fixed while changing its participants. Each pair realizes the same interaction through motion suited to its body structure and reach.",
+    "instruction": "Two participants hold a tray together, move it from A to B and set it down.",
+    "cases": [
+     {
+      "id": "B1",
+      "scene": "tray_walle_eve",
+      "cast": "WALL-E x EVE",
+      "text": "Wheeled and hovering."
+     },
+     {
+      "id": "B2",
+      "scene": "tray_g1_scout",
+      "cast": "Unitree G1 x Scout",
+      "text": "A tall and a short humanoid."
+     },
+     {
+      "id": "B3",
+      "scene": "tray_g1_walle",
+      "cast": "Unitree G1 x WALL-E",
+      "text": "A humanoid and short-armed tracks."
+     },
+     {
+      "id": "B4",
+      "scene": "tray_scout_eve",
+      "cast": "Scout x EVE",
+      "text": "A small humanoid and a hoverer."
+     },
+     {
+      "id": "B5",
+      "scene": "tray_g1_eve",
+      "cast": "Unitree G1 x EVE",
+      "text": "Two ways of moving."
+     },
+     {
+      "id": "B6",
+      "scene": "tray_walle_spot",
+      "cast": "WALL-E x Spot",
+      "text": "A tracked robot turns on the spot; a robot dog with an arm on its back walks around it."
+     },
+     {
+      "id": "B7",
+      "scene": "tray_g1_spot",
+      "cast": "Unitree G1 x Spot",
+      "text": "Two hands at the corners of the tray and one gripper; both step sideways."
+     },
+     {
+      "id": "B8",
+      "scene": "tray_spots",
+      "cast": "Spot x Spot",
+      "text": "Two robot dogs, one gripper each, stepping sideways together."
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "title": "One Cast, Diverse Instructions",
+    "lead": "Keep the participants fixed while changing who acts, how objects move, and when events occur.",
+    "cast": "WALL-E, EVE, seedling pot, ball, tray and two stands",
+    "cases": [
+     {
+      "id": "C1",
+      "scene": "delivery",
+      "text": "WALL-E hands the seedling pot to EVE.",
+      "note": "Basic handover"
+     },
+     {
+      "id": "C2",
+      "scene": "delivery_swap",
+      "text": "EVE hands the seedling pot to WALL-E.",
+      "note": "Roles swapped"
+     },
+     {
+      "id": "C3",
+      "scene": "delivery_approach",
+      "text": "Once EVE has come close and stopped, WALL-E holds out the pot.",
+      "note": "One event waits for another"
+     },
+     {
+      "id": "C4",
+      "scene": "delivery_inspect",
+      "text": "WALL-E holds out the pot; EVE takes it, lifts it to look, then puts it down.",
+      "note": "An event added in the middle"
+     },
+     {
+      "id": "C5",
+      "scene": "precious_cargo",
+      "text": "The two carry the pot on the tray to the other stand.",
+      "note": "Shared carrying instead"
+     },
+     {
+      "id": "C6",
+      "scene": "ball_there_back",
+      "text": "WALL-E hands the ball to EVE; EVE hands it back.",
+      "note": "There and back"
+     },
+     {
+      "id": "C7",
+      "scene": "via_stand",
+      "text": "WALL-E puts the pot on the stand; EVE takes it from there.",
+      "note": "Handover by way of a surface"
+     },
+     {
+      "id": "C8",
+      "scene": "carry_watch",
+      "text": "EVE moves with the pot; WALL-E stays put and follows her with its head.",
+      "note": "Manipulation with gaze"
+     }
+    ]
+   },
+   {
+    "id": "D",
+    "title": "From Interactions to Tasks",
+    "lead": "Combine contact, attachment, and handovers into longer tasks, with shared events coordinating sequential and parallel actions.",
+    "cases": [
+     {
+      "id": "D1",
+      "scene": "delivery",
+      "cast": "WALL-E, EVE, seedling pot",
+      "chain": [
+       "pick up",
+       "hold out",
+       "receive",
+       "place"
+      ]
+     },
+     {
+      "id": "D2",
+      "scene": "carry",
+      "cast": "Unitree G1, Scout, long crate",
+      "chain": [
+       "approach",
+       "grip together",
+       "lift",
+       "carry",
+       "set down"
+      ]
+     },
+     {
+      "id": "D3",
+      "scene": "catch_and_return",
+      "cast": "Unitree G1, Scout, ball",
+      "chain": [
+       "throw",
+       "catch",
+       "throw back",
+       "catch again"
+      ]
+     },
+     {
+      "id": "D4",
+      "scene": "delivery_partners",
+      "cast": "Go2, WALL-E, EVE, seedling pot",
+      "chain": [
+       "carry in",
+       "stop",
+       "EVE takes",
+       "hand to WALL-E",
+       "place"
+      ]
+     },
+     {
+      "id": "D5",
+      "scene": "pass_the_seedling",
+      "cast": "WALL-E, EVE, Spot, seedling pot",
+      "chain": [
+       "WALL-E hands over",
+       "EVE receives and moves",
+       "Spot receives",
+       "onto the stand"
+      ]
+     },
+     {
+      "id": "D6",
+      "scene": "door_pass",
+      "cast": "Unitree G1, Scout, door, box",
+      "chain": [
+       "G1 opens and holds",
+       "Scout carries the box through",
+       "G1 lets go"
+      ]
+     },
+     {
+      "id": "D7",
+      "scene": "follow_the_light",
+      "cast": "EVE, Fish, Flower, glowing orb",
+      "chain": [
+       "EVE passes the pond",
+       "fish turns and follows",
+       "EVE nears the bed",
+       "flower turns",
+       "orb set down"
+      ]
+     },
+     {
+      "id": "D8",
+      "scene": "friendship_delivery",
+      "cast": "WALL-E, EVE, Dragon, seedling pot",
+      "chain": [
+       "dragon lowers its head",
+       "WALL-E touches its nose",
+       "release",
+       "pot to EVE while the dragon watches",
+       "EVE places"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "scenes": {
+  "garden_circle": {
+   "title": "A Curious Garden",
+   "prompt": "EVE, WALL-E and Unitree G1 go 240 degrees round a flower on a circle of 1.4 m, EVE toward her right: she glides sideways and faces it, WALL-E drives and Unitree G1 walks along the circle. A whale girl goes round closer in, 0.9 m from the flower and across from EVE: it faces the flower and steps sideways, at the pace of its short legs. Every one of them keeps its eyes on the flower; the flower follows EVE alone with its head, which it turns 155 degrees to either side.",
+   "duration": 7.9,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "garden_dance": {
+   "title": "A Curious Garden: Stay in place and dance.",
+   "prompt": "EVE, WALL-E and Unitree G1 stand around a flower, 1.4 m from it and a quarter of the circle apart with the fourth. They dance where they are: she sways and tilts, he wags his hull and lifts his arms in turn, the walker steps, bounces and throws its arms. A whale girl stands closer in, 0.9 m from the flower and across from EVE, and holds its hands out in front of it in turn. Every one of them keeps its eyes on the flower; the flower follows EVE alone with its head, which it turns 155 degrees to either side.",
+   "duration": 7.5,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "garden_circle_dance": {
+   "title": "A Curious Garden: Dance while you circle.",
+   "prompt": "EVE, WALL-E and Unitree G1 go 240 degrees round a flower on a circle of 1.4 m, EVE toward her right: she glides sideways and faces it, WALL-E drives and Unitree G1 walks along the circle. On the way they dance: a bob and a tilt, a wag of the hull, a bounce, arms out and up in turn. A whale girl goes round closer in, 0.9 m from the flower and across from EVE: it faces the flower and steps sideways, at the pace of its short legs, and holds its hands out in front of it in turn. Every one of them keeps its eyes on the flower; the flower follows EVE alone with its head, which it turns 155 degrees to either side.",
+   "duration": 7.9,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "delivery": {
+   "title": "A Small Delivery",
+   "prompt": "WALL-E picks a seedling pot up from a stand, turns and holds it out. EVE takes it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 7.5,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "delivery_approach": {
+   "title": "A Small Delivery: Let EVE come closer first, then take it.",
+   "prompt": "WALL-E picks a seedling pot up from a stand, turns and holds it out. EVE glides 1.2 m closer first and only then takes it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 8.56,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "delivery_swap": {
+   "title": "A Small Delivery: Swap who hands over and who receives.",
+   "prompt": "EVE picks a seedling pot up from a stand, turns and holds it out. WALL-E takes it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 6.9,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "carry": {
+   "title": "Carry Together",
+   "prompt": "Unitree G1 and a scout robot hold a long crate by its sides, lift it off a stand, move it 1.0 m sideways to a second stand and set it down. Unitree G1 bends its knees to come down to its partner. The crate follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 6.4,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "carry_walle": {
+   "title": "Carry Together: Replace Scout with WALL-E.",
+   "prompt": "Unitree G1 and WALL-E hold a long crate by its sides, lift it off a stand. WALL-E turns on the spot and its partner goes around it, so the crate swings 1.0 m to a second stand, where they set it down. Unitree G1 bends its knees to come down to its partner. The crate follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 6.4,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "carry_slow": {
+   "title": "Carry Together: Move a little slower.",
+   "prompt": "Unitree G1 and a scout robot hold a long crate by its sides, lift it off a stand, move it 1.0 m sideways to a second stand and set it down. Unitree G1 bends its knees to come down to its partner. The crate follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 7.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "little_passenger": {
+   "title": "Horse and Rider",
+   "prompt": "A scout robot rides a mechanical horse that sets off, turns 70 degrees while it walks and comes to a stop. The rider is attached to the back of its mount, so it travels and turns with it; it bounces with the steps and leans into the bend.",
+   "duration": 6.2,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "horse_nose": {
+   "title": "Horse and Rider: Let Scout walk up and touch the horse's nose.",
+   "prompt": "A scout robot walks 0.9 m up to a mechanical horse, which stands and lowers its head, 30 degrees of its neck. A scout robot lays the right hand on its nose for 2.2 s while the animal nuzzles the hand: the hand is pinned to the nose, so it goes where the head goes. Then the hand lets go and the head comes up.",
+   "duration": 8.55,
+   "relations": [
+    "contact",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "horse_dance": {
+   "title": "Horse and Rider: Let them dance together.",
+   "prompt": "A scout robot and a mechanical horse dance face to face, 1.7 m apart, for 12 beats. A scout robot spins half way and ends on a pose; a mechanical horse trots on the spot, bobs on every beat, swings 12 degrees to either side, nods and lifts its head for the pose. Nothing touches; what couples them is the beat and the gaze.",
+   "duration": 6.9,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "bird_on_hand": {
+   "title": "A Soft Landing",
+   "prompt": "EVE floats 1.3 m forward, stops and swings her right fin out to the side. A bird glides in along an arc, flares and lands on the fin just as it is there, then folds its wings. From the landing on the bird is attached to the fin: EVE brings it round in front of her face, and the bird goes where the fin goes; they look at each other.",
+   "duration": 7.8,
+   "relations": [
+    "attach",
+    "contact",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "open_the_way": {
+   "title": "Open the Way",
+   "prompt": "Unitree G1 takes the handle of a closed door with the right hand, pushes the door open while stepping forward, and lets go. The door is an entity like any character: its leaf swings by its own program and the hand is pinned to the moving handle.",
+   "duration": 4.4,
+   "relations": [
+    "contact",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "precious_cargo": {
+   "title": "Precious Cargo",
+   "prompt": "WALL-E and EVE hold a tray by its two handles, lift it off a stand. WALL-E turns on the spot and its partner goes around it, so the tray swings 0.5 m to a second stand, where they set it down. A pot rides on the tray. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "pass_the_seedling": {
+   "title": "Pass the Seedling",
+   "prompt": "WALL-E holds a seedling pot out; EVE takes it between the tips of her fins, turns and holds it out to Spot with an arm, whose gripper leans in, pinches the rim, draws the pot in and sets it on a display stand. The pot is held by plates, by fins and by a gripper in turn, without a jump.",
+   "duration": 7.7,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "catch_and_return": {
+   "title": "Catch and Return",
+   "prompt": "Unitree G1 throws a ball in an arc to a scout robot 2.4 m away, who catches it, holds it for a moment and throws it back; Unitree G1 catches it again. The ball is held, flies, is held by the other, flies back and is held again, and each catching hand goes to where the ball will be.",
+   "duration": 5.7,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "friendly_greeting": {
+   "title": "A Friendly Greeting",
+   "prompt": "Unitree G1 and a scout robot walk up to each other, shake right hands and step apart. They differ in height and arm length: each takes the other's hand in front of its own right shoulder, Unitree G1 bends its knees and reaches down, and the grip settles where both hands come together and moves with the shake.",
+   "duration": 6.8,
+   "relations": [
+    "connect",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "high_five": {
+   "title": "A High-Flying High Five",
+   "prompt": "WALL-E rolls forward as EVE comes down from above. Both raise an arm and slap hands for a moment, high over the tracked robot, then celebrate: it waves both arms, she rises and spins once.",
+   "duration": 4.8,
+   "relations": [
+    "connect",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "stay_close": {
+   "title": "Stay Close",
+   "prompt": "Unitree Go2 sets off, speeds up, turns left and right, slows down and stops. A drone stays 1.5 m from it all the way: it was only told to fly the route at an even pace beside the dog, and the distance relation holds the range as the dog changes speed and direction. It flies facing the dog, its camera on it.",
+   "duration": 8.8,
+   "relations": [
+    "distance",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "crossing_paths": {
+   "title": "Crossing Paths",
+   "prompt": "WALL-E and Unitree G1 head for the same spot from different directions, each planned on a straight line that would run into the other. Avoid keeps them apart: both step aside in time, the tracked robot turning with its path, and both go on to where they were going. They look at each other as they pass.",
+   "duration": 6.0,
+   "relations": [
+    "avoid",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "delivery_partners": {
+   "title": "Delivery Partners",
+   "prompt": "EVE picks a seedling pot off the back of Unitree Go2, who has brought it, turns and holds it out. WALL-E takes it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 7.8,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "follow_the_light": {
+   "title": "Follow the Light",
+   "prompt": "EVE carries a glowing orb in both fins past a pond and on to a flower bed. A koi in the pond turns toward the orb and swims after it as far as the water goes; a flower turns its head toward the orb when it comes near. EVE lowers the orb onto a small stand beside the flower, lets go of it and draws back.",
+   "duration": 9.058,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "hoop_drone": {
+   "title": "G1 throws a hoop and the drone flies through it in mid-air.",
+   "prompt": "Unitree G1 holds a hoop 0.64 m wide upright by its near edge, swings it down and tosses it straight up. A drone that comes flying past at 2.4 m/s goes through the middle of the hoop at the top of its arc, 1.23 m above the hand; Unitree G1 catches the hoop 1.0 s after letting go, and its head follows the drone all the way. The hoop is carried by the hand, is ballistic in between and comes down to where the hand waits.",
+   "duration": 6.4,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "dance_battle": {
+   "title": "A dance battle: each dances a turn while the other watches.",
+   "prompt": "Unitree G1 and a scout robot face each other for a dance battle: Unitree G1 dances a turn with a spin while a scout robot watches, then a scout robot answers with its own moves while Unitree G1 watches, and both end on a pose. The two programs share one rhythm; the gaze changes sides with the turn.",
+   "duration": 6.9,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "bird_branch": {
+   "title": "A bird glides in and lands exactly on a branch while EVE watches.",
+   "prompt": "A bird glides in along an arc, slows down, flares and lands on a branch 1.4 m above the ground, then folds its wings and looks at EVE, who hovers in front of the branch and follows the bird with its head all the way. The flight ends over the branch and the two feet are pinned to its top from the moment the bird lands, so the body settles while the feet stay.",
+   "duration": 6.6,
+   "relations": [
+    "contact",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "desk": {
+   "title": "A duck robot walks across a desk; one lamp follows it, the other hops along.",
+   "prompt": "Microduck walks 1.6 m past a desk lamp, which turns its shade after it, while a hopping lamp hops along beside it. A lamp is a chain on a base: its upper arm and shade look like a neck and a head.",
+   "duration": 5.0,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "sky_dragons": {
+   "title": "Two flyers circle overhead; G1 and a radar dish turn to track them.",
+   "prompt": "A dragon and Charizard circle once in the air, opposite each other, 3.4 m above Unitree G1 and a radar dish. Both flyers keep their eyes on Unitree G1, who turns on the spot to follow a dragon; the dish tracks it too. Four different skeletons; every heading is a rate of turn, so the clip loops.",
+   "duration": 6.0,
+   "relations": [
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "reef_fish": {
+   "title": "Two swimmers circle a jellyfish under water.",
+   "prompt": "A koi and Gyarados swim one circle around a jellyfish: the small one close to it, 1 m from the middle, the big one 2.5 m out. A wave runs from side to side down each tail, and the tentacles of the jellyfish trail behind its pulses. Three bodies without a limb to stand on.",
+   "duration": 8.0,
+   "relations": [],
+   "failures": 0,
+   "overlay": true
+  },
+  "light_fish": {
+   "title": "EVE moves the orb along the pond; the fish turns and swims after it.",
+   "prompt": "EVE holds a glowing orb in both fins over the edge of a pond and glides along the far edge, facing the water: to the right. A koi in the pond turns its head and then its body toward the orb and swims after it, as far as the water goes.",
+   "duration": 6.014,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "ball_round": {
+   "title": "Three pass a ball in turn; every head turns to whoever holds it.",
+   "prompt": "Three pass a ball in turn. WALL-E holds it out and EVE takes it between the tips of her fins, rises, turns and brings it to Unitree G1, who turns its chest to her and takes it between its two palms; WALL-E turns and rolls up to Unitree G1, who turns back, squats and lowers the ball into its plates with both hands. The ball goes from hand to hand, never through the air, and every head follows it.",
+   "duration": 8.1,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_walle_eve": {
+   "title": "Wheeled and hovering.",
+   "prompt": "WALL-E and EVE hold a tray by its two handles, lift it off a stand. WALL-E turns on the spot and its partner goes around it, so the tray swings 0.5 m to a second stand, where they set it down. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_g1_scout": {
+   "title": "A tall and a short humanoid.",
+   "prompt": "Unitree G1 and a scout robot hold a tray by its two handles, lift it off a stand, move it 0.5 m sideways to a second stand and set it down. Unitree G1 takes it by the two corners of its end, the hands wide apart. Unitree G1 bends its knees to come down to its partner. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_g1_walle": {
+   "title": "A humanoid and short-armed tracks.",
+   "prompt": "Unitree G1 and WALL-E hold a tray by its two handles, lift it off a stand. WALL-E turns on the spot and its partner goes around it, so the tray swings 0.5 m to a second stand, where they set it down. Unitree G1 takes it by the two corners of its end, the hands wide apart. Unitree G1 bends its knees to come down to its partner. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_scout_eve": {
+   "title": "A small humanoid and a hoverer.",
+   "prompt": "A scout robot and EVE hold a tray by its two handles, lift it off a stand, move it 0.5 m sideways to a second stand and set it down. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_g1_eve": {
+   "title": "Two ways of moving.",
+   "prompt": "Unitree G1 and EVE hold a tray by its two handles, lift it off a stand, move it 0.5 m sideways to a second stand and set it down. Unitree G1 takes it by the two corners of its end, the hands wide apart. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_walle_spot": {
+   "title": "A tracked robot turns on the spot; a robot dog with an arm on its back walks around it.",
+   "prompt": "WALL-E and Spot with an arm hold a tray by its two handles, lift it off a stand. WALL-E turns on the spot and its partner goes around it, so the tray swings 0.5 m to a second stand, where they set it down. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_g1_spot": {
+   "title": "Two hands at the corners of the tray and one gripper; both step sideways.",
+   "prompt": "Unitree G1 and Spot with an arm hold a tray by its two handles, lift it off a stand, move it 0.5 m sideways to a second stand and set it down. Unitree G1 takes it by the two corners of its end, the hands wide apart. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "tray_spots": {
+   "title": "Two robot dogs, one gripper each, stepping sideways together.",
+   "prompt": "Spot with an arm and Spot with an arm hold a tray by its two handles, lift it off a stand, move it 0.5 m sideways to a second stand and set it down. The tray follows every grip at once; each participant keeps to what its own body can do.",
+   "duration": 5.6,
+   "relations": [
+    "attach"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "delivery_inspect": {
+   "title": "WALL-E holds out the pot; EVE takes it, lifts it to look, then puts it down.",
+   "prompt": "WALL-E picks a seedling pot up from a stand, turns and holds it out. EVE takes it, lifts it in front of its face to look at it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 9.9,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "ball_there_back": {
+   "title": "WALL-E hands the ball to EVE; EVE hands it back.",
+   "prompt": "WALL-E holds a ball out and EVE takes it between the tips of her fins, lifts it in front of her face for 1 s, lowers it and hands it back; WALL-E takes it again. The ball is held by one pair of hands, by the other, and by the first again, and both look at it.",
+   "duration": 6.4,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "via_stand": {
+   "title": "WALL-E puts the pot on the stand; EVE takes it from there.",
+   "prompt": "WALL-E rolls up to a stand with a seedling pot in its hands, sets the pot down and backs away; EVE glides in from the side, takes the pot from the stand and rises with it. The pot changes hands by way of the stand: no hand meets a hand.",
+   "duration": 6.8,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "carry_watch": {
+   "title": "EVE moves with the pot; WALL-E stays put and follows her with its head.",
+   "prompt": "EVE glides 2.2 m with a seedling pot in its fins, passing 1.1 m in front of WALL-E, who stays where it is and turns its head after her all the way.",
+   "duration": 6.59,
+   "relations": [
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "door_pass": {
+   "title": "Unitree G1, Scout, door, box: G1 opens and holds > Scout carries the box through > G1 lets go",
+   "prompt": "Unitree G1 takes the handle of a closed door, pulls it wide open, stepping back around the hinge with it, and holds it there; a scout robot walks through the doorway carrying a box with both hands; then Unitree G1 lets go. The hand stays on the handle while the door swings and while the other passes.",
+   "duration": 7.2,
+   "relations": [
+    "contact",
+    "attach",
+    "orient"
+   ],
+   "failures": 0,
+   "overlay": true
+  },
+  "friendship_delivery": {
+   "title": "WALL-E, EVE, Dragon, seedling pot: dragon lowers its head > WALL-E touches its nose > release > pot to EVE while the dragon watches > EVE places",
+   "prompt": "A dragon stands beside the stand and lowers its head; WALL-E lays its right hand on the tip of the snout, lets go and turns to the stand, and the dragon lifts its head and watches the pot from then on. WALL-E picks a seedling pot up from a stand, turns and holds it out. EVE takes it, turns and sets it on a second stand. The pot goes from one pair of hands to the other without a jump; both watch it all the way.",
+   "duration": 13.1,
+   "relations": [
+    "contact",
+    "orient",
+    "attach"
+   ],
+   "failures": 0,
+   "overlay": true
+  }
+ }
+}
